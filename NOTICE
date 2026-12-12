@@ -1,0 +1,20 @@
+hunyuanvideo-1.5-mlx
+Copyright 2026 Fredrik Lindstrom
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It is an MLX port that follows the structure, module and weight-key names of the HunyuanVideo 1.5
+implementation in Hugging Face diffusers (https://github.com/huggingface/diffusers, pinned at commit
+c09288269fc9aa6902686dc29c38ef6af77c8d65), in particular:
+  src/diffusers/models/transformers/transformer_hunyuan_video15.py
+  src/diffusers/models/autoencoders/autoencoder_kl_hunyuanvideo15.py
+  src/diffusers/pipelines/hunyuan_video1_5/
+Those files are Copyright 2025 The Hunyuan Team / The HunyuanVideo Team and The HuggingFace Team,
+licensed under the Apache License, Version 2.0.
+
+The text and image encoders follow the Qwen2.5-VL, T5 and SigLIP implementations in Hugging Face
+transformers (https://github.com/huggingface/transformers), Copyright The HuggingFace Team,
+licensed under the Apache License, Version 2.0.
+
+No model weights are included. The HunyuanVideo 1.5 weights are licensed separately by Tencent under the
+Tencent Hunyuan Community License Agreement; see README.md, "Model licence".

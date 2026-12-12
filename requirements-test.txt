@@ -1,0 +1,4 @@
+# tests/test_parity.py: PyTorch reference on CPU (tested with torch 2.15, transformers 5.27)
+-r requirements.txt
+torch>=2.5
+diffusers @ git+https://github.com/huggingface/diffusers@c09288269fc9aa6902686dc29c38ef6af77c8d65

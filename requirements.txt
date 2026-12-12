@@ -1,0 +1,8 @@
+# Runtime (tested versions). Apple Silicon, macOS.
+mlx>=0.31.1
+numpy>=2.0
+pillow>=11.0
+imageio>=2.38
+imageio-ffmpeg>=0.6
+transformers>=5.0      # tokenizers only; no PyTorch needed at runtime
+huggingface_hub>=1.0   # the `hf` CLI used by download.sh

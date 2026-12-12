@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.uv-cache/
+results/
+out/
+*.mp4
+*.npy
+*.safetensors
+models/
+.DS_Store
